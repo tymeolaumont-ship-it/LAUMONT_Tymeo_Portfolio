@@ -222,6 +222,7 @@ details[open] summary img {
 }
 
 
+
 .fond-secondaire {
     background-color: var(--couleur-secondaire);
 }
@@ -246,6 +247,13 @@ footer {
     margin-inline: auto;
     padding: 0px 24px 24px 24px;
 
+}
+
+
+.menu nav {
+    background-color: var(--couleur-principal);
+    padding: 16px 24px;
+    max-width: calc(100vw - 48px);
 }
 
 .montagne {
