@@ -1,18 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://tymeolaumont-ship-it.github.io</loc>
-  </url>
-  <url>
-    <loc>https://tymeolaumont-ship-it.github.io/projet1/index.html</loc>
-  </url>
-  <url>
-    <loc>https://tymeolaumont-ship-it.github.io/projet2/index.html</loc>
-  </url>
-  <url>
-    <loc>https://tymeolaumont-ship-it.github.io/a-propos-de-moi/index.html</loc>
-  </url>
-  <url>
-    <loc>https://tymeolaumont-ship-it.github.io/mentions-legales/index.html</loc>
-  </url>
+  <url><loc>https://tymeolaumont-ship-it.github.io/</loc></url>
+  <url><loc>https://tymeolaumont-ship-it.github.io/projet1/</loc></url>
+  <url><loc>https://tymeolaumont-ship-it.github.io/projet2/</loc></url>
+  <url><loc>https://tymeolaumont-ship-it.github.io/a-propos-de-moi/</loc></url>
+  <url><loc>https://tymeolaumont-ship-it.github.io/mentions-legales/</loc></url>
 </urlset>

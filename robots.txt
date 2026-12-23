@@ -1,8 +1,6 @@
 
 User-Agent: *
 Allow: /
-Disallow: /mentions-legales/
-
 
 User-agent: GPTBot
 Disallow: /
@@ -11,5 +9,4 @@ User-agent: ChatGPT-User
 Disallow: /
 
 
-Sitemap: 
-https://tymeolaumont-ship-it.github.io/sitemap.xml
+Sitemap: https://tymeolaumont-ship-it.github.io/sitemap.xml
